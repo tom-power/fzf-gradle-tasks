@@ -2,20 +2,21 @@
 
 _gradle_tasks() {
     _tasks=(
+        "classes"
+        "testClasses"
         "build"
         "clean"
         "test"
-        "assemble"
     )
     
     _npmTasks=(
+        "npmInstall"
         "npmBuild"
     )
     
     _options=(
-        "--parallel"
+        "--dry-run"
         "--rerun-tasks"
-        "--refresh-dependencies"
     )
     
     _completions=()
