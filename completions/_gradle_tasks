@@ -2,11 +2,11 @@
 
 _gradle_tasks() {
     _tasks=(
-        "classes"
-        "testClasses"
         "build"
         "clean"
         "test"
+        "classes"
+        "testClasses"
     )
     
     _options=(
