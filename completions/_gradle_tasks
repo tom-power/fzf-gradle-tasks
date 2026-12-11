@@ -9,11 +9,6 @@ _gradle_tasks() {
         "test"
     )
     
-    _npmTasks=(
-        "npmInstall"
-        "npmBuild"
-    )
-    
     _options=(
         "--dry-run"
         "--rerun-tasks"
@@ -22,7 +17,7 @@ _gradle_tasks() {
     _completions=()
 
     _withTasksAll() {
-        _completions+=("${_tasks[@]}" "${_npmTasks[@]}")
+        _completions+=("${_tasks[@]}")
     }
 
     _alreadySelected=("${words[@]:1}")    
